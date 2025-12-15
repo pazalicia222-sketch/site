@@ -1,0 +1,32 @@
+body
+{
+  font-family: 'Poppins', sans-serif;
+  font-size: 96px;
+  font-weight: 900;
+  letter-spacing: 1px;
+
+  background: linear-gradient(
+    120deg,
+    #65c7c7,
+    #56d1f6,
+    #d00b925d,
+    #85558b9f,
+    #b17f61
+  );
+  background-size: 300% 300%;
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow:
+    2px 2px 0 #2d110f,
+    9px 9px 1px rgba(185, 18, 107, 0.738);
+
+  animation: brilhoLento 6s ease-in-out infinite;
+}
+
+@keyframes brilhoLento {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
